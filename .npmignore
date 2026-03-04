@@ -1,0 +1,19 @@
+# Development files — excluded from npm publish
+.env
+.env.*
+!.env.example
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+
+# Docker / CI
+Dockerfile
+.dockerignore
+railway.toml
+.github/
+
+# Internal cursor/claude config
+.cursor/
+.claude-plugin/
+.mcp.json

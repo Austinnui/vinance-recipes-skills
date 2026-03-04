@@ -1,0 +1,45 @@
+{
+  "name": "vinance-recipes",
+  "version": "1.0.0",
+  "description": "Production-ready React/Next.js component recipes for AI coding agents — MCP server + ShipSwift-compatible skills",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "vinance-recipes": "bin/install.js"
+  },
+  "files": [
+    "index.js",
+    "bin/",
+    "recipes/",
+    "skills/",
+    "skills.json",
+    ".claude-plugin/",
+    ".env.example",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node index.js",
+    "start:http": "PORT=3100 node index.js",
+    "install-local": "node bin/install.js install ."
+  },
+  "keywords": [
+    "mcp", "mcp-server", "cursor", "ai", "recipes",
+    "react", "nextjs", "components", "tailwind",
+    "shipswift", "skills"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Austinnui/vinance-recipes-skills.git"
+  },
+  "homepage": "https://github.com/Austinnui/vinance-recipes-skills",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "zod": "^3.23.0"
+  }
+}

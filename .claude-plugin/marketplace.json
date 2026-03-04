@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0",
+  "plugins": [
+    {
+      "name": "vinance-recipes",
+      "description": "Production-ready React/Next.js component recipes — animations, charts, UI, and full-stack modules.",
+      "path": "."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "name": "vinance-recipes",
+  "description": "Production-ready React/Next.js component recipes — animations, charts, UI, and full-stack modules",
+  "homepage": "https://github.com/signerlabs/vinance-recipes-skills",
+  "skills": [
+    {
+      "name": "add-component",
+      "path": "skills/add-component",
+      "description": "Add a React/Next.js component from Vinance Recipes"
+    },
+    {
+      "name": "build-feature",
+      "path": "skills/build-feature",
+      "description": "Build a full feature by combining multiple Vinance Recipes"
+    },
+    {
+      "name": "explore-recipes",
+      "path": "skills/explore-recipes",
+      "description": "Browse and discover all available Vinance Recipes"
+    }
+  ],
+  "mcpServer": {
+    "name": "vinance-recipes",
+    "command": "node",
+    "args": ["index.js"],
+    "installCommand": "npx vinance-recipes install"
+  }
+}
