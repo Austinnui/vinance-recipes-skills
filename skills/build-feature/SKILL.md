@@ -23,6 +23,8 @@ Before starting, verify the recipe server is available by calling `listRecipes`.
    - A landing page → `searchRecipes("scroll reveal")`, `searchRecipes("button")`, `searchRecipes("card")`
    - A dashboard → `searchRecipes("sidebar")`, `searchRecipes("chart")`, `searchRecipes("loading")`
    - An auth flow → `searchRecipes("auth")`, `searchRecipes("protected")`, `searchRecipes("input")`
+   - A settings page → `searchRecipes("tabs")`, `searchRecipes("drawer")`, `searchRecipes("stepper")`
+   - A data admin page → `searchRecipes("table")`, `searchRecipes("toast")`, `searchRecipes("loading")`
 
 3. **Fetch full implementations**: Use `getRecipe` for each relevant recipe to get the complete source code, architecture notes, and integration checklist.
 
@@ -44,12 +46,18 @@ Before starting, verify the recipe server is available by calling `listRecipes`.
 
 | Feature | Recipes |
 |---------|---------|
-| Landing page | scroll-reveal + enhanced-button + enhanced-card |
-| Auth flow | enhanced-input + protected-route + auth-provider |
-| Dashboard | dashboard-layout + recharts + loading + user-avatar |
-| Internationalised app | locale-provider + language-switcher |
-| Data table with loading | shimmer + error-boundary + recharts |
-| Legal gate | legal-consent-modal + auth-provider |
+| Landing page | scroll-reveal + enhanced-button + enhanced-card + header-footer |
+| Auth flow | enhanced-input + protected-route + auth-provider 🔒 |
+| Dashboard | dashboard-layout + recharts 🔒 + loading + user-avatar |
+| Internationalised app | locale-provider 🔒 + language-switcher |
+| Data admin panel | dashboard-layout + data-table 🔒 + shimmer + toast |
+| Onboarding wizard | onboarding + enhanced-button + progress (stepper) |
+| Settings page | tabs + drawer + faq-accordion + enhanced-input |
+| Legal gate | legal-consent-modal + auth-provider 🔒 |
+| Interactive product page | before-after-slider 🔒 + tabs + toast |
+| Animated marketing page | animated-dashboard 🔒 + typewriter + scroll-reveal |
+
+> 🔒 Pro recipes require `VINANCE_API_KEY` in the MCP server environment.
 
 ## Guidelines
 

@@ -15,37 +15,35 @@ Add production-ready React/Next.js components using the Vinance Recipes catalog.
 
 Before starting, verify the recipe server is available by calling `listRecipes`.
 
-If the tools are not available, add the MCP server to `.cursor/mcp.json`:
-```json
-{
-  "mcpServers": {
-    "vinance-recipes": {
-      "command": "node",
-      "args": ["c:/Users/lenovo/vinance-platform/recipes-server/index.js"]
-    }
-  }
-}
-```
+If the tools are not available, run `npx vinance-recipes install` from your project root, then reload Cursor.
 
 ## Workflow
 
 1. **Identify the component type**: Determine what the user needs:
-   - **Animation**: scroll-reveal, page-transition, shimmer, animated-dashboard
-   - **Chart**: simple-bar, recharts (line/bar/pie)
-   - **UI Component**: enhanced-button, enhanced-card, enhanced-input, loading, protected-route, modal, user-avatar, language-switcher, icons, error-boundary
-   - **Module**: dashboard-layout, header-footer, auth-provider, locale-provider, legal-consent-modal
+   - **Animation**: scroll-reveal, page-transition, shimmer, typewriter, animated-dashboard 🔒
+   - **Chart**: simple-bar, recharts 🔒
+   - **UI Component**: enhanced-button, enhanced-card, enhanced-input, loading, protected-route, modal, user-avatar, language-switcher, icons, error-boundary, toast, onboarding, drawer, faq-accordion, tabs, stepper, floating-label, legal-consent-modal
+   - **UI Component (Pro)**: data-table 🔒, before-after-slider 🔒
+   - **Module**: dashboard-layout, header-footer
+   - **Module (Pro)**: auth-provider 🔒, locale-provider 🔒
 
 2. **Search for the recipe**: Use `searchRecipes` with the component name. Examples:
    - User says "add a gradient button" → `searchRecipes("button")`
    - User says "add shimmer loading" → `searchRecipes("shimmer")`
    - User says "I need a modal" → `searchRecipes("modal")`
    - User says "add a line chart" → `searchRecipes("chart")`
+   - User says "add toast notification" → `searchRecipes("toast")`
+   - User says "add a drawer" → `searchRecipes("drawer")`
+   - User says "add an accordion" → `searchRecipes("accordion")`
+   - User says "add tabs" → `searchRecipes("tabs")`
+   - User says "add a data table" → `searchRecipes("table")`
 
 3. **Fetch the full recipe**: Use `getRecipe` with the recipe ID to get:
    - Complete TypeScript source code
    - Props documentation
    - Usage examples
    - Any required setup (CSS keyframes, config changes, etc.)
+   - For Pro recipes, pass `apiKey` if `VINANCE_API_KEY` is configured
 
 4. **Integrate into the project**: Adapt the recipe code to the project:
    - Place the file in `frontend/components/`
@@ -64,3 +62,4 @@ If the tools are not available, add the MCP server to `.cursor/mcp.json`:
 - Import from `@/components/` using the Next.js path alias
 - Prefer Tailwind utility classes; do not add custom CSS unless the recipe specifies it
 - For dark UI, use the `[#0a0a0a]` background and `white/5`, `white/10` borders
+- 🔒 Pro recipes require a `VINANCE_API_KEY` set in the MCP server environment

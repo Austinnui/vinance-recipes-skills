@@ -1,6 +1,6 @@
 # Vinance Recipes
 
-> **ShipSwift for React/Next.js** — 31 production-ready components delivered to your AI coding agent via MCP.
+> **ShipSwift for React/Next.js** — 31 production-ready components (25 free · 6 pro) delivered to your AI coding agent via MCP.
 
 [![npm](https://img.shields.io/npm/v/vinance-recipes)](https://www.npmjs.com/package/vinance-recipes)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -46,7 +46,7 @@ Once installed, just ask your AI:
 
 ## What's included
 
-### Free (19 recipes)
+### Free (25 recipes)
 | ID | Name | Category |
 |----|------|----------|
 | `animation-scroll-reveal` | Scroll Reveal | Animation |
@@ -57,26 +57,31 @@ Once installed, just ask your AI:
 | `component-enhanced-button` | Enhanced Button | Component |
 | `component-enhanced-card` | Enhanced Card | Component |
 | `component-enhanced-input` | Enhanced Input | Component |
+| `component-loading` | Loading Components | Component |
+| `component-protected-route` | Protected Route | Component |
 | `component-modal` | Modal | Component |
+| `component-user-avatar` | User Avatar | Component |
+| `component-language-switcher` | Language Switcher | Component |
+| `component-legal-consent-modal` | Legal Consent Modal | Component |
+| `component-icons` | Feature Icons | Component |
+| `component-error-boundary` | Error Boundary | Component |
 | `component-toast` | Toast Notification | Component |
-| `component-tabs` | Tabs | Component |
 | `component-onboarding` | Onboarding Flow | Component |
 | `component-drawer` | Drawer / Sheet | Component |
 | `component-faq-accordion` | FAQ Accordion | Component |
+| `component-tabs` | Tabs | Component |
 | `component-stepper` | Stepper | Component |
-| `component-user-avatar` | User Avatar | Component |
-| `component-error-boundary` | Error Boundary | Component |
+| `component-floating-label` | Floating Label Input | Component |
 | `module-dashboard-layout` | Dashboard Layout | Module |
 | `module-header-footer` | Header & Footer | Module |
 
-### Pro (7 recipes, API key required)
+### Pro (6 recipes, API key required)
 | ID | Name | Category |
 |----|------|----------|
 | `animation-animated-dashboard` | Animated Dashboard | Animation |
 | `chart-recharts` | Recharts Chart | Chart |
 | `component-data-table` | Data Table | Component |
 | `component-before-after-slider` | Before/After Slider | Component |
-| `component-floating-label` | Floating Label Input | Component |
 | `module-auth-provider` | Auth Provider | Module |
 | `module-locale-provider` | Locale Provider | Module |
 

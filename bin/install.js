@@ -150,14 +150,14 @@ try {
   if (!lock.skills) lock.skills = {};
 
   const packageMeta = readJSON(join(PACKAGE_ROOT, 'package.json')) ?? {};
-  const repoUrl = packageMeta.repository?.url ?? packageMeta.homepage ?? 'https://github.com/signerlabs/vinance-recipes-skills';
+  const repoUrl = packageMeta.repository?.url ?? packageMeta.homepage ?? 'https://github.com/Austinnui/vinance-recipes-skills';
 
   for (const skillName of skillDirs) {
     const dest = join(globalAgentsDir, skillName);
     copyDir(join(skillsSrc, skillName), dest);
 
     lock.skills[skillName] = {
-      source: 'signerlabs/vinance-recipes-skills',
+      source: 'Austinnui/vinance-recipes-skills',
       sourceType: 'github',
       sourceUrl: repoUrl,
       skillPath: `skills/${skillName}/SKILL.md`,
@@ -189,5 +189,5 @@ console.log(`
    Then ask: "explore recipes for my dashboard app"
 
    ${recipeCount} production-ready React/Next.js components ready.
-   Docs: https://github.com/signerlabs/vinance-recipes-skills
+   Docs: https://github.com/Austinnui/vinance-recipes-skills
 `);

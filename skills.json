@@ -2,7 +2,7 @@
   "version": 1,
   "name": "vinance-recipes",
   "description": "Production-ready React/Next.js component recipes — animations, charts, UI, and full-stack modules",
-  "homepage": "https://github.com/signerlabs/vinance-recipes-skills",
+  "homepage": "https://github.com/Austinnui/vinance-recipes-skills",
   "skills": [
     {
       "name": "add-component",
