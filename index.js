@@ -218,6 +218,29 @@ function createServer() {
     );
   }
 
+  // recipe-catalog — aggregate JSON resource listing all recipe metadata
+  server.resource(
+    'recipe-catalog',
+    'vinance-recipes://recipes/catalog',
+    {
+      description: 'Complete list of all available Vinance Recipes (31 total: 25 free + 6 pro) with their metadata (id, name, description, tier, tags, category).',
+      mimeType: 'application/json',
+    },
+    async (resourceUri) => {
+      const catalog = recipes.map((r) => ({
+        id: r.id,
+        name: r.name,
+        description: r.description,
+        category: r.category,
+        tier: r.tier,
+        tags: r.tags,
+      }));
+      return {
+        contents: [{ uri: resourceUri.href, mimeType: 'application/json', text: JSON.stringify(catalog, null, 2) }],
+      };
+    }
+  );
+
   // ── Prompts ────────────────────────────────────────────────────────────
   // Registered MCP Prompts — triggered by Cursor with structured arguments.
   // Analogous to ShipSwift's explore-recipes and build-feature prompts.
