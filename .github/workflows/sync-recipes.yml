@@ -31,7 +31,7 @@ jobs:
       # ── Node.js ───────────────────────────────────────────────────────────────
       - uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '24'
 
       # ── Run sync script ───────────────────────────────────────────────────────
       # GITHUB_ACTIONS=true is auto-set by the runner.
