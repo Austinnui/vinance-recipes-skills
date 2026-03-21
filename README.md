@@ -174,7 +174,7 @@ All source code is available locally under the MIT license. Pro recipes add usag
 | Architecture notes | — | Via `getRecipe` |
 
 **Price**: $89, one-time payment, lifetime access.
-**Get it**: [hello@digitai.blue](mailto:hello@digitai.blue?subject=Vinance+Recipes+Pro)
+**Get it**: [lhj191110@163.com](mailto:lhj191110@163.com?subject=Vinance+Recipes+Pro)
 
 After purchasing, set your API key:
 
@@ -187,7 +187,7 @@ export VINANCE_API_KEY=vr_live_xxxxx
 ## Links
 
 - **GitHub**: [github.com/Austinnui/vinance-recipes-skills](https://github.com/Austinnui/vinance-recipes-skills)
-- **Contact**: [hello@digitai.blue](mailto:hello@digitai.blue)
+- **Contact**: [lhj191110@163.com](mailto:lhj191110@163.com)
 
 ## License
 
