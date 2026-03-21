@@ -348,6 +348,38 @@ export const recipes = [
     tier: 'free',
     tags: ['heatmap', 'activity', 'calendar', 'github', 'contributions', 'grid', 'chart'],
   },
+  {
+    id: 'component-markdown-text',
+    name: 'MarkdownText',
+    description: 'Lightweight markdown renderer with zero dependencies. Supports headings, bold, italic, code blocks, lists, blockquotes, and links. Includes ThinkingIndicator AI typing animation.',
+    category: 'component',
+    tier: 'free',
+    tags: ['markdown', 'renderer', 'text', 'ai', 'typing', 'thinking', 'prose'],
+  },
+  {
+    id: 'module-image-upload',
+    name: 'ImageUpload',
+    description: 'Drag-and-drop image uploader with webcam capture (WebRTC), per-file progress bar, preview grid, and XHR upload. Web equivalent of a native camera picker.',
+    category: 'module',
+    tier: 'free',
+    tags: ['upload', 'image', 'camera', 'webcam', 'drag-drop', 'preview', 'file'],
+  },
+  {
+    id: 'module-chat-view',
+    name: 'ChatView',
+    description: 'Full-featured chat UI: message bubbles, AI typing indicator, SSE streaming, copy-to-clipboard, and auto-scroll. Works with any LLM API.',
+    category: 'module',
+    tier: 'pro',
+    tags: ['chat', 'ai', 'messages', 'streaming', 'sse', 'llm', 'conversation'],
+  },
+  {
+    id: 'module-paywall',
+    name: 'Paywall',
+    description: 'Subscription paywall modal with Stripe Checkout, pricing tiers, restore purchase flow, and usePaywall hook. Web equivalent of StoreKit 2 subscriptions.',
+    category: 'module',
+    tier: 'pro',
+    tags: ['paywall', 'pricing', 'stripe', 'subscription', 'modal', 'monetization', 'checkout'],
+  },
 ];
 
 export const categories = ['animation', 'chart', 'component', 'module'];

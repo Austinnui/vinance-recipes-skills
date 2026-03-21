@@ -38,6 +38,7 @@ All source files are under `src/`. Each component is self-contained — copy the
 | Icons | `Icons.tsx` | Product feature SVG icons organised by section color |
 | ErrorBoundary | `ErrorBoundary.tsx` | React class component for rendering errors with fallback screen |
 | OnboardingFlow | `OnboardingFlow.tsx` | Multi-step onboarding wizard with animated progress dots and slide transitions |
+| MarkdownText | `MarkdownText.tsx` | Lightweight zero-dep markdown renderer. Includes ThinkingIndicator AI typing animation |
 
 ## Component — Feedback (`src/component/feedback/`)
 
@@ -72,6 +73,9 @@ Multi-file patterns. Each module is self-contained.
 |--------|------|-------------|
 | DashboardLayout | `DashboardLayout.tsx` | Sidebar + main content layout with grouped nav sections, active state, user avatar |
 | HeaderFooter | `HeaderFooter.tsx` | Fixed header with scroll-hide, backdrop blur, mega-dropdowns. Grid footer |
+| ImageUpload | `ImageUpload.tsx` | Drag-and-drop uploader with webcam capture (WebRTC), progress, and preview grid |
+| ChatView | `ChatView.tsx` | 🔒 Pro — Full chat UI: bubbles, typing indicator, SSE streaming, copy-to-clipboard |
+| Paywall | `Paywall.tsx` | 🔒 Pro — Subscription paywall with Stripe Checkout, pricing tiers, usePaywall hook |
 | AuthProvider | `AuthProvider.tsx` | 🔒 Pro — React context provider initialising auth from localStorage token on mount |
 | LocaleProvider | `LocaleProvider.tsx` | 🔒 Pro — Wraps next-intl ClientProvider with locale from cookie. Zero-flash detection |
 
