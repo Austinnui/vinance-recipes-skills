@@ -1,0 +1,68 @@
+name: Sync derived files
+
+# Triggers every time something is pushed to main —
+# or you can manually dispatch it from the GitHub Actions tab.
+on:
+  push:
+    branches: [main]
+    paths:
+      # Only run when recipes actually change
+      - 'recipes/catalog.js'
+      - 'recipes/**/*.md'
+      - 'src/**/*.tsx'
+      - 'sync.mjs'
+  workflow_dispatch:   # manual trigger
+
+permissions:
+  contents: write      # needed to push the auto-commit back
+
+jobs:
+  sync:
+    name: Sync docs & descriptors
+    runs-on: ubuntu-latest
+
+    steps:
+      # ── Checkout ──────────────────────────────────────────────────────────────
+      - uses: actions/checkout@v4
+        with:
+          # Fetch full history so we can push back
+          fetch-depth: 0
+
+      # ── Node.js ───────────────────────────────────────────────────────────────
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      # ── Run sync script ───────────────────────────────────────────────────────
+      - name: Run sync.mjs
+        run: |
+          # In CI we skip the Cursor-cache writes (Windows-only path).
+          # Set a flag so sync.mjs skips those sections.
+          NODE_ENV=ci node sync.mjs --ci-github
+        # --ci-github is a new flag handled below (see sync.mjs GITHUB_ACTIONS guard)
+
+      # We actually run without --ci so it writes files, then we check for changes.
+      - name: Run sync.mjs (write mode)
+        run: node sync.mjs
+        env:
+          GITHUB_ACTIONS: 'true'
+
+      # ── Commit changed files back ──────────────────────────────────────────────
+      - name: Commit updated files
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          # Stage only files that sync.mjs can change
+          git add \
+            skills/catalog.md \
+            README.md \
+            index.js \
+            recipes/catalog.js || true
+
+          if git diff --cached --quiet; then
+            echo "Nothing to commit — all files are in sync."
+          else
+            git commit -m "chore: auto-sync derived files [skip ci]"
+            git push
+          fi

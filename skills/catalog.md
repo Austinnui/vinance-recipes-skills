@@ -2,68 +2,71 @@
 
 All source files are under `src/`. Each component is self-contained — copy the file(s) plus `src/util/utils.ts` into your project.
 
+> **45 recipes** · 37 free · 8 Pro  
+> Animation: 9 · Chart: 8 · Component: 21 · Module: 7
+
 ## Animation (`src/animation/`)
 
 | Component | File | Description |
 |-----------|------|-------------|
-| ScrollReveal | `ScrollReveal.tsx` | Intersection-observer scroll animations: fadeUp, fadeDown, fadeLeft, fadeRight, scale, blur. Includes StaggerReveal |
-| Shimmer | `Shimmer.tsx` | Shimmer skeleton loading effect. Includes ShimmerWrapper, TextSkeleton, CardSkeleton, AvatarSkeleton |
-| PageTransition | `PageTransition.tsx` | Route change loading bar with gradient progress for Next.js App Router |
-| TypewriterText | `TypewriterText.tsx` | Character-by-character typing animation with blinking cursor, cycles through strings |
-| AnimatedDashboard | `AnimatedDashboard.tsx` | 🔒 Pro — self-animating marketing dashboard mockup with brand rankings and SVG line chart |
-| Parallax | `Parallax.tsx` | Multi-layer parallax scroll. Configurable speed multiplier and direction |
-| AnimatedCounter | `AnimatedCounter.tsx` | Count up/down to target with easing. Triggers on scroll into view |
-| AnimatedGradient | `AnimatedGradient.tsx` | Soft animated mesh/aurora gradient background. Pure CSS + React |
-| Float | `Float.tsx` | Floating hover lift for cards. Includes FloatCard, HoverScale, PulseRing |
+| Scroll Reveal | `ScrollReveal.tsx` | Intersection-observer scroll animations: fadeUp, fadeDown, fadeLeft, fadeRight, scale, blur |
+| Page Transition | `PageTransition.tsx` | Route change loading bar with gradient progress and fade transition for Next |
+| Shimmer Effect | `Shimmer.tsx` | Shimmer skeleton loading effect for placeholders |
+| Animated Dashboard | `AnimatedDashboard.tsx` | 🔒 Pro — Self-animating marketing dashboard mockup with brand rankings, progressive SVG line chart, animated counter, and pulse animations |
+| Typewriter Text | `Typewriter.tsx` | Types text character-by-character with blinking cursor |
+| Parallax Scroll | `Parallax.tsx` | Multi-layer parallax scroll effect |
+| Animated Counter | `Counter.tsx` | Counts up/down to a target number with easing |
+| Animated Gradient | `Gradient.tsx` | Soft animated mesh/aurora gradient background |
+| Float & Hover | `Float.tsx` | Smooth floating hover lift for cards and buttons |
 
 ## Chart (`src/chart/`)
 
 | Component | File | Description |
 |-----------|------|-------------|
-| SimpleBarChart | `SimpleBarChart.tsx` | Lightweight CSS-only bar chart with gradient fills. No library required |
-| RechartsWrapper | `RechartsWrapper.tsx` | 🔒 Pro — Generic chart wrapper for Line, Bar, and Pie charts using recharts |
-| LineChart | `LineChart.tsx` | Pure SVG line chart with animated draw-on-mount. No library required |
-| DonutChart | `DonutChart.tsx` | Interactive SVG donut/ring chart. Click-to-highlight segment, animated draw |
-| GaugeChart | `GaugeChart.tsx` | Semicircular gauge/speedometer with animated needle and color zones |
-| AreaChart | `AreaChart.tsx` | SVG area chart with gradient fill and animated path draw |
-| Sparkline | `Sparkline.tsx` | Compact inline sparkline for tables and dashboards. Line and bar variants |
-| ActivityHeatmap | `ActivityHeatmap.tsx` | GitHub-style 52-week contribution heatmap grid with tooltips |
+| Simple Bar Chart | `SimpleBar.tsx` | Lightweight CSS-only bar chart with gradient fills |
+| Recharts Chart | `Recharts.tsx` | 🔒 Pro — Generic chart wrapper for Line, Bar, and Pie charts using recharts with ResponsiveContainer |
+| Line Chart | `Line.tsx` | Pure CSS/SVG line chart with animated draw-on-mount |
+| Donut Chart | `Donut.tsx` | Interactive SVG donut/ring chart |
+| Gauge Chart | `Gauge.tsx` | Semicircular gauge/speedometer chart |
+| Area Chart | `Area.tsx` | SVG area chart with gradient fill and animated path draw |
+| Sparkline | `Sparkline.tsx` | Compact inline sparkline for tables and dashboards |
+| Activity Heatmap | `Heatmap.tsx` | GitHub-style contribution heatmap grid |
 
 ## Component — Display (`src/component/display/`)
 
 | Component | File | Description |
 |-----------|------|-------------|
-| EnhancedCard | `EnhancedCard.tsx` | Card with default/glass/gradient/glow variants, optional 3D hover, mouse-tracking glow |
-| UserAvatar | `UserAvatar.tsx` | Avatar with 4 sizes, round or square shape, deterministic fallback image |
-| Icons | `Icons.tsx` | Product feature SVG icons organised by section color |
-| ErrorBoundary | `ErrorBoundary.tsx` | React class component for rendering errors with fallback screen |
-| OnboardingFlow | `OnboardingFlow.tsx` | Multi-step onboarding wizard with animated progress dots and slide transitions |
-| MarkdownText | `MarkdownText.tsx` | Lightweight zero-dep markdown renderer. Includes ThinkingIndicator AI typing animation |
+| Enhanced Card | `EnhancedCard.tsx` | Card with default/glass/gradient/glow variants, optional 3D hover, mouse-tracking glow |
+| User Avatar | `UserAvatar.tsx` | Avatar with 4 sizes (sm/md/lg/xl), round or square shape, and deterministic Unsplash fallback image keyed by username |
+| Feature Icons | `Icons.tsx` | Product feature SVG icons organised by section color |
+| Error Boundary | `ErrorBoundary.tsx` | React class component that catches rendering errors and shows a fallback or default "Something went wrong" screen |
+| Onboarding Flow | `Onboarding.tsx` | Multi-step onboarding wizard with animated progress dots, slide transitions, skip button, and completion callback |
+| MarkdownText | `MarkdownText.tsx` | Lightweight markdown renderer with zero dependencies |
 
 ## Component — Feedback (`src/component/feedback/`)
 
 | Component | File | Description |
 |-----------|------|-------------|
-| Loading | `Loading.tsx` | LoadingSpinner (spinning ring), Skeleton (pulse), PageLoader (full-screen branded) |
-| Toast | `Toast.tsx` | Global toast/alert system via React context. 4 types: success, error, warning, info |
+| Loading Components | `Loading.tsx` | LoadingSpinner (spinning ring), Skeleton (pulse block), and PageLoader (full-screen branded loader) |
+| Toast Notification | `Toast.tsx` | Global toast/alert system via React context |
 
 ## Component — Input (`src/component/input/`)
 
 | Component | File | Description |
 |-----------|------|-------------|
-| EnhancedButton | `EnhancedButton.tsx` | Multi-variant button (primary/secondary/ghost/gradient) with loading state, icon support, FAB |
-| EnhancedInput | `EnhancedInput.tsx` | Input and Textarea with label, error, hint, left/right icon, purple focus glow |
-| Modal | `Modal.tsx` | Accessible modal dialog with backdrop and 4 size variants (sm/md/lg/xl) |
-| Drawer | `Drawer.tsx` | Slide-in side panel or bottom sheet with backdrop and Escape key support |
-| FAQAccordion | `FAQAccordion.tsx` | Animated expand/collapse accordion. Single or multi-open mode |
-| Tabs | `Tabs.tsx` | Tab navigation with underline or pill variant and animated indicator |
+| Enhanced Button | `EnhancedButton.tsx` | Multi-variant button (primary/secondary/ghost/gradient) with loading state, icon support, FAB, and IconButton |
+| Enhanced Input | `EnhancedInput.tsx` | Input and Textarea with label, error, hint, left/right icon, and purple focus glow |
+| Protected Route | `ProtectedRoute.tsx` | Auth-guarded route wrapper for Next |
+| Modal | `Modal.tsx` | Accessible modal dialog with backdrop, title bar, X close button, and 4 size variants (sm/md/lg/xl) |
+| Language Switcher | `LanguageSwitcher.tsx` | Globe-icon dropdown that reads/writes a locale cookie and reloads the page |
+| Legal Consent Modal | `LegalConsentModal.tsx` | Full-screen consent gate with checkbox, privacy/terms links, API submission, and loading/error states |
+| Drawer / Sheet | `Drawer.tsx` | Slide-in side panel (left/right) or bottom sheet with backdrop, Escape key support, body scroll lock, and aria attributes |
+| FAQ Accordion | `FaqAccordion.tsx` | Animated expand/collapse accordion |
+| Tabs | `Tabs.tsx` | Tab navigation with underline or pill variant, animated indicator, badge support, controlled/uncontrolled modes |
 | Stepper | `Stepper.tsx` | Numeric increment/decrement stepper with min/max/step enforcement |
-| FloatingLabelInput | `FloatingLabelInput.tsx` | Input with floating label that animates above the field on focus/fill |
-| LanguageSwitcher | `LanguageSwitcher.tsx` | Globe-icon dropdown that reads/writes a locale cookie and reloads the page |
-| LegalConsentModal | `LegalConsentModal.tsx` | Full-screen consent gate with checkbox, privacy/terms links, API submission |
-| ProtectedRoute | `ProtectedRoute.tsx` | Auth-guarded route wrapper for Next.js — redirects to login if unauthenticated |
-| DataTable | `DataTable.tsx` | 🔒 Pro — Sortable, paginated data table with type-safe column config and row click |
-| BeforeAfterSlider | `BeforeAfterSlider.tsx` | 🔒 Pro — Drag-to-compare slider for two images. Mouse, touch, and keyboard support |
+| Before / After Slider | `BeforeAfterSlider.tsx` | 🔒 Pro — Drag-to-compare slider for two images |
+| Data Table | `DataTable.tsx` | 🔒 Pro — Sortable, paginated data table with type-safe column config, loading skeleton, empty state, and optional row click handler |
+| Floating Label Input | `FloatingLabel.tsx` | Input with floating label that animates above the field on focus/fill |
 
 ## Module (`src/module/`)
 
@@ -71,13 +74,13 @@ Multi-file patterns. Each module is self-contained.
 
 | Module | File | Description |
 |--------|------|-------------|
-| DashboardLayout | `DashboardLayout.tsx` | Sidebar + main content layout with grouped nav sections, active state, user avatar |
-| HeaderFooter | `HeaderFooter.tsx` | Fixed header with scroll-hide, backdrop blur, mega-dropdowns. Grid footer |
-| ImageUpload | `ImageUpload.tsx` | Drag-and-drop uploader with webcam capture (WebRTC), progress, and preview grid |
-| ChatView | `ChatView.tsx` | 🔒 Pro — Full chat UI: bubbles, typing indicator, SSE streaming, copy-to-clipboard |
-| Paywall | `Paywall.tsx` | 🔒 Pro — Subscription paywall with Stripe Checkout, pricing tiers, usePaywall hook |
-| AuthProvider | `AuthProvider.tsx` | 🔒 Pro — React context provider initialising auth from localStorage token on mount |
-| LocaleProvider | `LocaleProvider.tsx` | 🔒 Pro — Wraps next-intl ClientProvider with locale from cookie. Zero-flash detection |
+| Dashboard Layout | `DashboardLayout.tsx` | Sidebar + main content layout |
+| Header & Footer | `HeaderFooter.tsx` | Fixed header with scroll-hide, backdrop blur, mega-dropdowns, mobile menu |
+| Auth Provider | `AuthProvider.tsx` | 🔒 Pro — React context provider that initialises auth from localStorage token on mount |
+| Locale Provider | `LocaleProvider.tsx` | 🔒 Pro — Wraps next-intl ClientProvider with locale from cookie |
+| ImageUpload | `ImageUpload.tsx` | Drag-and-drop image uploader with webcam capture (WebRTC), per-file progress bar, preview grid, and XHR upload |
+| ChatView | `ChatView.tsx` | 🔒 Pro — Full-featured chat UI: message bubbles, AI typing indicator, SSE streaming, copy-to-clipboard, and auto-scroll |
+| Paywall | `Paywall.tsx` | 🔒 Pro — Subscription paywall modal with Stripe Checkout, pricing tiers, restore purchase flow, and usePaywall hook |
 
 ## Utilities (`src/util/`)
 
