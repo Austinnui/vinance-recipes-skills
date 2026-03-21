@@ -34,18 +34,11 @@ jobs:
           node-version: '20'
 
       # ── Run sync script ───────────────────────────────────────────────────────
+      # GITHUB_ACTIONS=true is auto-set by the runner.
+      # sync.mjs checks this flag to skip Windows-only Cursor cache paths
+      # and the frontend page which lives outside this repository.
       - name: Run sync.mjs
-        run: |
-          # In CI we skip the Cursor-cache writes (Windows-only path).
-          # Set a flag so sync.mjs skips those sections.
-          NODE_ENV=ci node sync.mjs --ci-github
-        # --ci-github is a new flag handled below (see sync.mjs GITHUB_ACTIONS guard)
-
-      # We actually run without --ci so it writes files, then we check for changes.
-      - name: Run sync.mjs (write mode)
         run: node sync.mjs
-        env:
-          GITHUB_ACTIONS: 'true'
 
       # ── Commit changed files back ──────────────────────────────────────────────
       - name: Commit updated files

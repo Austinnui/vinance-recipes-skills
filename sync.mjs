@@ -297,7 +297,13 @@ if (indexPattern.test(indexJs)) {
 
 hdr('5/6  Frontend landing page (vinance-recipes/page.tsx)')
 
+// The frontend lives in the monorepo (../frontend/), which only exists locally.
+// In GitHub Actions the repo is just recipes-server — skip this step.
 const frontendPath = '../frontend/app/vinance-recipes/page.tsx'
+
+if (IN_GH_ACTIONS || !existsSync(join(__dirname, frontendPath))) {
+  console.log('  (skipped — frontend is outside this repository)')
+} else {
 let frontendPage = read(frontendPath)
 
 // Update STATS
@@ -340,6 +346,7 @@ frontendPage = frontendPage.replace(
 )
 
 write(frontendPath, frontendPage)
+} // end frontend else
 
 // ─── 6. README.md recipe counts ───────────────────────────────────────────────
 
