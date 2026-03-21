@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "vinance-recipes": {
+      "type": "http",
+      "url": "http://localhost:3100/mcp",
+      "headers": {
+        "Authorization": "Bearer ${VINANCE_API_KEY}"
+      }
+    }
+  }
+}

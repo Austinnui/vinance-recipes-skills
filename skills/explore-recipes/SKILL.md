@@ -9,9 +9,9 @@ description: >
 
 # Explore Vinance Recipes
 
-Browse the full catalog of Vinance Recipes — 31 production-ready React/Next.js implementations covering animations, charts, UI components, and full-stack modules.
+Browse the full catalog of Vinance Recipes — 41 production-ready React/Next.js implementations covering animations, charts, UI components, and full-stack modules.
 
-**Free tier:** 25 recipes · **Pro tier:** 6 recipes (API key required)
+**Free tier:** 35 recipes · **Pro tier:** 6 recipes (API key required)
 
 ## Prerequisites Check
 
@@ -23,9 +23,9 @@ Before starting, verify the recipe server is available by calling `listRecipes`.
 
    | Category | Free | Pro | Examples |
    |----------|------|-----|---------|
-   | Animation | 3 | 1 | scroll-reveal, page-transition, shimmer, typewriter |
-   | Chart | 1 | 1 | simple-bar · recharts (Pro) |
-   | Component | 18 | 2 | button, card, modal, toast, tabs, drawer, accordion, data-table (Pro)... |
+   | Animation | 8 | 1 | scroll-reveal, parallax, counter, gradient, float, typewriter, shimmer, page-transition · animated-dashboard (Pro) |
+   | Chart | 7 | 1 | line, donut, gauge, area, sparkline, heatmap, simple-bar · recharts (Pro) |
+   | Component | 18 | 2 | button, card, modal, toast, tabs, drawer, accordion, floating-label... · data-table (Pro), before-after-slider (Pro) |
    | Module | 2 | 2 | dashboard-layout, header-footer · auth-provider (Pro), locale-provider (Pro) |
 
 2. **Filter by category** (optional): If the user is interested in a specific category, use `listRecipes` with the category filter, or `searchRecipes` with relevant keywords.

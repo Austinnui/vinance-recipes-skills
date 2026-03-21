@@ -4,4 +4,7 @@ node_modules/
 .DS_Store
 Thumbs.db
 dist/
-.cursor/mcp.json
+.cursor/
+package-lock.json
+deploy.ps1
+test-mcp.mjs

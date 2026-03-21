@@ -1,151 +1,136 @@
-# Vinance Recipes
+# Vinance Recipes Skills
 
-> **41 production-ready React / Next.js components** (35 free · 6 pro) delivered to your AI coding agent via MCP.
+**Install once. Build React/Next.js apps with production-ready component recipes — right inside your AI coding tool.**
 
-[![npm](https://img.shields.io/npm/v/vinance-recipes)](https://www.npmjs.com/package/vinance-recipes)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+Vinance Recipes provides copy-paste-ready implementations for animations, charts, UI components, and full-stack modules (auth, i18n, dashboard layouts, data tables, onboarding, and more). This repository distributes Vinance Recipes as **Skills** for 30+ AI coding tools.
 
----
+## Quick Start
 
-## Install in 10 seconds
+### Step 1: Install Skills
 
 ```bash
 npx skills add Austinnui/vinance-recipes-skills
 ```
 
-Or via npx:
+One command. Works with Claude Code, Cursor, Codex, Copilot, Windsurf, Gemini, and 30+ more AI tools.
+
+### Step 2: Connect the Recipe Server
+
+Your AI tool needs MCP access to fetch Vinance Recipes. Pick your tool and run one command:
+
+**Claude Code** (recommended — zero config):
+
+```bash
+claude mcp add --transport http vinance-recipes http://localhost:3100/mcp
+```
+
+**Other tools:**
+
+| Tool | Setup |
+|------|-------|
+| **Gemini CLI** | `gemini mcp add --transport http vinance-recipes http://localhost:3100/mcp` |
+| **Cursor** | Add `{"mcpServers":{"vinance-recipes":{"type":"streamableHttp","url":"http://localhost:3100/mcp"}}}` to `.cursor/mcp.json` |
+| **VS Code Copilot** | Add `{"servers":{"vinance-recipes":{"type":"http","url":"http://localhost:3100/mcp"}}}` to `.vscode/mcp.json` |
+| **Windsurf** | Add `{"mcpServers":{"vinance-recipes":{"serverUrl":"http://localhost:3100/mcp"}}}` to `~/.codeium/windsurf/mcp_config.json` |
+
+Restart your AI tool after adding the server.
+
+### Step 3: Start the Recipe Server
 
 ```bash
 npx vinance-recipes install
 ```
 
-Reload Cursor. Done.
-
----
-
-## Usage
-
-Once installed, just ask your AI:
-
-```
-"add a toast notification"
-"build an auth flow with protected routes"
-"explore recipes for my e-commerce dashboard"
-"add a sortable data table"
-```
-
----
-
-## What's included
-
-### Free (25 recipes)
-| ID | Name | Category |
-|----|------|----------|
-| `animation-scroll-reveal` | Scroll Reveal | Animation |
-| `animation-page-transition` | Page Transition | Animation |
-| `animation-shimmer` | Shimmer Effect | Animation |
-| `animation-typewriter` | Typewriter Text | Animation |
-| `chart-simple-bar` | Simple Bar Chart | Chart |
-| `component-enhanced-button` | Enhanced Button | Component |
-| `component-enhanced-card` | Enhanced Card | Component |
-| `component-enhanced-input` | Enhanced Input | Component |
-| `component-loading` | Loading Components | Component |
-| `component-protected-route` | Protected Route | Component |
-| `component-modal` | Modal | Component |
-| `component-user-avatar` | User Avatar | Component |
-| `component-language-switcher` | Language Switcher | Component |
-| `component-legal-consent-modal` | Legal Consent Modal | Component |
-| `component-icons` | Feature Icons | Component |
-| `component-error-boundary` | Error Boundary | Component |
-| `component-toast` | Toast Notification | Component |
-| `component-onboarding` | Onboarding Flow | Component |
-| `component-drawer` | Drawer / Sheet | Component |
-| `component-faq-accordion` | FAQ Accordion | Component |
-| `component-tabs` | Tabs | Component |
-| `component-stepper` | Stepper | Component |
-| `component-floating-label` | Floating Label Input | Component |
-| `module-dashboard-layout` | Dashboard Layout | Module |
-| `module-header-footer` | Header & Footer | Module |
-
-### Pro (6 recipes, API key required)
-| ID | Name | Category |
-|----|------|----------|
-| `animation-animated-dashboard` | Animated Dashboard | Animation |
-| `chart-recharts` | Recharts Chart | Chart |
-| `component-data-table` | Data Table | Component |
-| `component-before-after-slider` | Before/After Slider | Component |
-| `module-auth-provider` | Auth Provider | Module |
-| `module-locale-provider` | Locale Provider | Module |
-
-Get Pro at https://vinance-recipes.app/pro — $89 one-time, lifetime access.
-
----
-
-## MCP Tools
-
-| Tool | Description |
-|------|-------------|
-| `listRecipes` | List all recipes by category (Free + Pro) |
-| `searchRecipes` | Full-text search across titles, descriptions, tags, and source code |
-| `getRecipe` | Get complete copy-paste-ready source code for a recipe |
-
-## MCP Resources
-
-Every recipe is also exposed as an MCP Resource at `vinance-recipes://recipes/{id}` — Cursor can index and inject them directly into context.
-
-## MCP Prompts
-
-- `explore-recipes` — personalised recipe recommendations for your project type
-- `build-feature` — full implementation plan combining multiple recipes
-
-## Skills
-
-Three AI skills are installed globally in `~/.agents/skills/`:
-
-| Skill | Trigger |
-|-------|---------|
-| `add-component` | "add a button", "add a modal" |
-| `build-feature` | "build auth flow", "build dashboard" |
-| `explore-recipes` | "explore recipes", "what components are available?" |
-
----
-
-## HTTP mode (remote deployment)
+Or run directly:
 
 ```bash
-PORT=3100 VINANCE_API_KEY=your-key node index.js
+git clone https://github.com/Austinnui/vinance-recipes-skills.git
+cd vinance-recipes-skills
+npm install
+npm start
 ```
 
-Then set the AI client to POST to `http://your-server:3100/mcp` with `Authorization: Bearer your-key`.
+### Step 4: Start Building
 
-One-click deploy to [Railway](https://railway.app): just push this repo and set `VINANCE_API_KEY` in the environment variables.
+Try saying:
+- `explore recipes` — browse the full catalog
+- `show me animation components` — filter by category
+- `build a dashboard with auth` — generate a complete feature
 
----
+## What You Get
 
-## Manual Cursor setup
+### Skills (AI Workflow Instructions)
 
-If you prefer to configure manually, add to `.cursor/mcp.json`:
+| Skill | Triggers | What It Does |
+|-------|----------|-------------|
+| **build-feature** | "build", "create", "add a feature" | Searches recipes and generates a full integration plan |
+| **add-component** | "add component", "add X view" | Finds the right recipe and integrates it into your project |
+| **explore-recipes** | "explore", "browse", "show recipes" | Lists all available recipes organized by category |
 
-```json
-{
-  "mcpServers": {
-    "vinance-recipes": {
-      "command": "node",
-      "args": ["/absolute/path/to/vinance-recipes-skills/index.js"]
-    }
-  }
-}
+### Recipe Server (MCP)
+
+Once connected, your AI tool has access to:
+
+- **`listRecipes`** — Browse all recipes, filter by category
+- **`searchRecipes`** — Search by keyword across titles, descriptions, and code
+- **`getRecipe`** — Get complete source code with usage examples and architecture docs
+
+## Recipe Catalog
+
+| Category | Count | Examples |
+|----------|-------|---------|
+| **Animation** | 9 | Parallax, Counter, Gradient, Float, Shimmer, Typewriter, Scroll Reveal, Page Transition |
+| **Chart** | 8 | Line, Donut, Gauge, Area, Sparkline, Heatmap, Simple Bar, Recharts |
+| **Component** | 20 | Button, Card, Input, Modal, Toast, Tabs, Drawer, Data Table, Onboarding... |
+| **Module** | 4 | Dashboard Layout, Header & Footer, Auth Provider, Locale Provider |
+
+**41 total · 35 free · 6 Pro**
+
+## Vinance Recipes Pro
+
+Most recipes are **free** and always available. A few advanced recipes require Vinance Recipes Pro:
+
+- **Pro recipes**: Recharts, Animated Dashboard, Data Table, Before/After Slider, Auth Provider, Locale Provider
+- **Price**: $89, one-time payment, lifetime access
+- **Get it**: [hello@digitai.blue](mailto:hello@digitai.blue?subject=Vinance+Recipes+Pro)
+
+After purchasing, set your API key:
+
+```bash
+# Add to ~/.zshrc or ~/.bashrc
+export VINANCE_API_KEY=vr_live_xxxxx
 ```
 
----
+Then restart your AI tool. The recipe server automatically picks up the key.
 
-## Requirements
+## Repository Structure
 
-- Node.js 18+
-- Cursor with MCP support (or any MCP-compatible AI client)
+```
+Austinnui/vinance-recipes-skills/
+├── skills/                           # Cross-platform Skills (npx skills add)
+│   ├── build-feature/SKILL.md
+│   ├── add-component/SKILL.md
+│   └── explore-recipes/SKILL.md
+├── plugins/
+│   └── vinance-recipes/
+│       ├── .mcp.json                 # Auto-configures recipe server (Claude Code Plugin)
+│       ├── .claude-plugin/
+│       │   └── plugin.json
+│       └── skills/
+│           ├── build-feature/SKILL.md
+│           ├── add-component/SKILL.md
+│           └── explore-recipes/SKILL.md
+├── recipes/                          # Recipe source files (.md)
+├── index.js                          # MCP server (stdio + HTTP)
+├── CLAUDE.md
+└── README.md
+```
 
----
+## Links
+
+- **GitHub**: [github.com/Austinnui/vinance-recipes-skills](https://github.com/Austinnui/vinance-recipes-skills)
+- **Contact**: [hello@digitai.blue](mailto:hello@digitai.blue)
 
 ## License
 
-MIT © 2026
+MIT

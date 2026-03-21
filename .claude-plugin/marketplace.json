@@ -3,8 +3,8 @@
   "plugins": [
     {
       "name": "vinance-recipes",
-      "description": "Production-ready React/Next.js component recipes — animations, charts, UI, and full-stack modules.",
-      "path": "."
+      "description": "Build React/Next.js apps faster with 41 production-ready recipes. Covers animations, charts, UI components, and full-stack modules (auth, i18n, dashboard, data tables).",
+      "path": "plugins/vinance-recipes"
     }
   ]
 }

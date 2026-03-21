@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0",
+  "name": "vinance-recipes",
+  "description": "Build React/Next.js apps faster with 41 production-ready recipes. Covers animations, charts, UI components, and full-stack modules (auth, i18n, dashboard, data tables).",
+  "version": "1.0.0",
+  "homepage": "https://github.com/Austinnui/vinance-recipes-skills",
+  "repository": "https://github.com/Austinnui/vinance-recipes-skills"
+}

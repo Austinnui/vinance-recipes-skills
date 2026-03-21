@@ -20,8 +20,8 @@ If the tools are not available, run `npx vinance-recipes install` from your proj
 ## Workflow
 
 1. **Identify the component type**: Determine what the user needs:
-   - **Animation**: scroll-reveal, page-transition, shimmer, typewriter, animated-dashboard 🔒
-   - **Chart**: simple-bar, recharts 🔒
+   - **Animation**: scroll-reveal, page-transition, shimmer, typewriter, parallax, counter, gradient, float, animated-dashboard 🔒
+   - **Chart**: simple-bar, line, donut, gauge, area, sparkline, heatmap, recharts 🔒
    - **UI Component**: enhanced-button, enhanced-card, enhanced-input, loading, protected-route, modal, user-avatar, language-switcher, icons, error-boundary, toast, onboarding, drawer, faq-accordion, tabs, stepper, floating-label, legal-consent-modal
    - **UI Component (Pro)**: data-table 🔒, before-after-slider 🔒
    - **Module**: dashboard-layout, header-footer
