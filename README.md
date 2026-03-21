@@ -1,17 +1,9 @@
 # Vinance Recipes
 
-> **ShipSwift for React/Next.js** — 31 production-ready components (25 free · 6 pro) delivered to your AI coding agent via MCP.
+> **41 production-ready React / Next.js components** (35 free · 6 pro) delivered to your AI coding agent via MCP.
 
 [![npm](https://img.shields.io/npm/v/vinance-recipes)](https://www.npmjs.com/package/vinance-recipes)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-
----
-
-## What is this?
-
-Vinance Recipes is an MCP (Model Context Protocol) server that gives AI coding agents like [Cursor](https://cursor.so) instant access to 31 complete, copy-paste-ready React / Next.js component implementations — animations, charts, UI modules, and full-stack patterns.
-
-Inspired by [ShipSwift](https://shipswift.app) (the iOS/SwiftUI equivalent).
 
 ---
 

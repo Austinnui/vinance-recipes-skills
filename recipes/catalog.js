@@ -264,6 +264,90 @@ export const recipes = [
     tier: 'free',
     tags: ['input', 'floating-label', 'material', 'form', 'password', 'label'],
   },
+
+  // ── Animation additions (→ 9 total, matching ShipSwift) ──────────────────
+  {
+    id: 'animation-parallax',
+    name: 'Parallax Scroll',
+    description: 'Multi-layer parallax scroll effect. Elements move at different speeds creating depth. Configurable layers, speed multipliers, and direction.',
+    category: 'animation',
+    tier: 'free',
+    tags: ['parallax', 'scroll', 'depth', 'layer', 'hero', 'background'],
+  },
+  {
+    id: 'animation-counter',
+    name: 'Animated Counter',
+    description: 'Counts up/down to a target number with easing. Supports duration, decimal places, prefix/suffix (e.g. $, %). Triggers on scroll into view.',
+    category: 'animation',
+    tier: 'free',
+    tags: ['counter', 'number', 'animate', 'count-up', 'stats', 'easing'],
+  },
+  {
+    id: 'animation-gradient',
+    name: 'Animated Gradient',
+    description: 'Soft animated mesh/aurora gradient background. Configurable color stops, speed, and blur. Zero dependencies — pure CSS + React.',
+    category: 'animation',
+    tier: 'free',
+    tags: ['gradient', 'aurora', 'mesh', 'background', 'color', 'css', 'hero'],
+  },
+  {
+    id: 'animation-float',
+    name: 'Float & Hover',
+    description: 'Smooth floating hover lift for cards and buttons. Includes FloatCard, HoverScale, and PulseRing variants. GPU-accelerated transform.',
+    category: 'animation',
+    tier: 'free',
+    tags: ['float', 'hover', 'lift', 'card', 'scale', 'transform', 'interaction'],
+  },
+
+  // ── Chart additions (→ 8 total, matching ShipSwift) ──────────────────────
+  {
+    id: 'chart-line',
+    name: 'Line Chart',
+    description: 'Pure CSS/SVG line chart with animated draw-on-mount. No library required. Supports multi-series, tooltips, and responsive container.',
+    category: 'chart',
+    tier: 'free',
+    tags: ['chart', 'line', 'svg', 'css', 'data', 'trend', 'timeseries'],
+  },
+  {
+    id: 'chart-donut',
+    name: 'Donut Chart',
+    description: 'Interactive SVG donut/ring chart. Tap-to-highlight segment, animated draw, center label slot, and legend. No library required.',
+    category: 'chart',
+    tier: 'free',
+    tags: ['chart', 'donut', 'ring', 'pie', 'svg', 'data', 'percentage'],
+  },
+  {
+    id: 'chart-gauge',
+    name: 'Gauge Chart',
+    description: 'Semicircular gauge/speedometer chart. Configurable min/max/value, color zones (green/yellow/red), animated needle, and center readout.',
+    category: 'chart',
+    tier: 'free',
+    tags: ['chart', 'gauge', 'speedometer', 'meter', 'kpi', 'svg', 'dial'],
+  },
+  {
+    id: 'chart-area',
+    name: 'Area Chart',
+    description: 'SVG area chart with gradient fill and animated path draw. Multi-series support, hover crosshair, and responsive wrapper.',
+    category: 'chart',
+    tier: 'free',
+    tags: ['chart', 'area', 'svg', 'fill', 'gradient', 'data', 'timeseries'],
+  },
+  {
+    id: 'chart-sparkline',
+    name: 'Sparkline',
+    description: 'Compact inline sparkline for tables and dashboards. Line and bar variants, configurable color, no axes, minimal markup.',
+    category: 'chart',
+    tier: 'free',
+    tags: ['sparkline', 'chart', 'mini', 'inline', 'table', 'dashboard', 'trend'],
+  },
+  {
+    id: 'chart-heatmap',
+    name: 'Activity Heatmap',
+    description: 'GitHub-style contribution heatmap grid. 52-week × 7-day layout, configurable color scale, tooltip on hover, and week labels.',
+    category: 'chart',
+    tier: 'free',
+    tags: ['heatmap', 'activity', 'calendar', 'github', 'contributions', 'grid', 'chart'],
+  },
 ];
 
 export const categories = ['animation', 'chart', 'component', 'module'];
