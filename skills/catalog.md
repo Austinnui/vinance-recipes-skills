@@ -2,8 +2,8 @@
 
 All source files are under `src/`. Each component is self-contained — copy the file(s) plus `src/util/utils.ts` into your project.
 
-> **45 recipes** · 37 free · 8 Pro  
-> Animation: 9 · Chart: 8 · Component: 21 · Module: 7
+> **55 recipes** · 45 free · 10 Pro  
+> Animation: 14 · Chart: 10 · Component: 21 · Module: 10
 
 ## Animation (`src/animation/`)
 
@@ -18,6 +18,11 @@ All source files are under `src/`. Each component is self-contained — copy the
 | Animated Counter | `Counter.tsx` | Counts up/down to a target number with easing |
 | Animated Gradient | `Gradient.tsx` | Soft animated mesh/aurora gradient background |
 | Float & Hover | `Float.tsx` | Smooth floating hover lift for cards and buttons |
+| GlowSweep | `GlowSweep.tsx` | Animated glowing conic-gradient border that rotates around a card |
+| LightSweep | `LightSweep.tsx` | Shimmer light that sweeps across a card on hover or in a loop |
+| OrbitingLogos | `OrbitingLogos.tsx` | Icons / logos orbiting a central element in configurable circular rings |
+| ScanningOverlay | `ScanningOverlay.tsx` | AI / QR scanning effect overlay with animated scan line, corner brackets, pulsing dot, and status text |
+| ShakingIcon | `ShakingIcon.tsx` | Icon or button that shakes/wobbles on hover, click, or error |
 
 ## Chart (`src/chart/`)
 
@@ -31,6 +36,8 @@ All source files are under `src/`. Each component is self-contained — copy the
 | Area Chart | `Area.tsx` | SVG area chart with gradient fill and animated path draw |
 | Sparkline | `Sparkline.tsx` | Compact inline sparkline for tables and dashboards |
 | Activity Heatmap | `Heatmap.tsx` | GitHub-style contribution heatmap grid |
+| RadarChart | `Radar.tsx` | Pure SVG radar / spider chart |
+| ScatterChart | `Scatter.tsx` | Pure SVG scatter / bubble chart with multi-series support, hover tooltips, optional regression line, and Z-axis bubble sizing |
 
 ## Component — Display (`src/component/display/`)
 
@@ -81,6 +88,9 @@ Multi-file patterns. Each module is self-contained.
 | ImageUpload | `ImageUpload.tsx` | Drag-and-drop image uploader with webcam capture (WebRTC), per-file progress bar, preview grid, and XHR upload |
 | ChatView | `ChatView.tsx` | 🔒 Pro — Full-featured chat UI: message bubbles, AI typing indicator, SSE streaming, copy-to-clipboard, and auto-scroll |
 | Paywall | `Paywall.tsx` | 🔒 Pro — Subscription paywall modal with Stripe Checkout, pricing tiers, restore purchase flow, and usePaywall hook |
+| SettingsPage | `SettingsPage.tsx` | Full settings page with language switcher, dark mode toggle, notifications, share button, legal links, and sign out |
+| BackgroundRemoval | `BackgroundRemoval.tsx` | 🔒 Pro — Remove image backgrounds via remove |
+| TikTokPixel | `TiktokPixel.tsx` | 🔒 Pro — TikTok Pixel browser integration + server-side Events API |
 
 ## Utilities (`src/util/`)
 

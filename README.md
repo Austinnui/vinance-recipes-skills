@@ -156,7 +156,7 @@ Vinance Recipes provides **free and pro recipes** via Skills — each recipe inc
 | Component | 20 | Button, Card, Modal, Toast, Tabs, Drawer, Data Table... |
 | Module | 4 | Dashboard Layout, Header & Footer, Auth, i18n |
 
-**45 total · 37 free · 6 Pro**
+**45 total · 45 free · 6 Pro**
 
 Three MCP tools available: `listRecipes`, `searchRecipes`, `getRecipe`.
 

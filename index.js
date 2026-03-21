@@ -223,7 +223,7 @@ function createServer() {
     'recipe-catalog',
     'vinance-recipes://recipes/catalog',
     {
-      description: 'Complete list of all available Vinance Recipes (45 total: 37 free + 8 pro) with their metadata (id, name, description, tier, tags, category).',
+      description: 'Complete list of all available Vinance Recipes (55 total: 45 free + 10 pro) with their metadata (id, name, description, tier, tags, category).',
       mimeType: 'application/json',
     },
     async (resourceUri) => {
