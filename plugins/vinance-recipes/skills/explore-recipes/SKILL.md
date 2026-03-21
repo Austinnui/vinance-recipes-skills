@@ -19,7 +19,7 @@ Before starting, verify the recipe server is available by calling `listRecipes`.
 
 ## Workflow
 
-1. **List available recipes**: Use `listRecipes` to get the full catalog. Present them organised by category:
+1. **List available recipes**: Read `skills/catalog.md` for the local catalog, or use the MCP tool `listRecipes` if the server is running. Present them organised by category:
 
    | Category | Free | Pro | Examples |
    |----------|------|-----|---------|
