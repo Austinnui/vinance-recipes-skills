@@ -8,3 +8,5 @@ dist/
 package-lock.json
 deploy.ps1
 test-mcp.mjs
+test-full.mjs
+extract-src.mjs

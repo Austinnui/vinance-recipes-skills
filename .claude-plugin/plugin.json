@@ -1,8 +1,0 @@
-{
-  "schema_version": "1.0",
-  "name": "vinance-recipes",
-  "description": "Build React/Next.js apps faster with production-ready component recipes. Covers animations, charts, UI components, and full-stack modules (auth, i18n, dashboard layout, legal consent). Powered by the Vinance Recipes MCP server.",
-  "version": "1.0.0",
-  "homepage": "https://github.com/signerlabs/vinance-platform",
-  "repository": "https://github.com/signerlabs/vinance-platform"
-}

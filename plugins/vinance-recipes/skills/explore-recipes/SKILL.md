@@ -15,39 +15,43 @@ Browse the full catalog of Vinance Recipes — 41 production-ready React/Next.js
 
 ## Prerequisites Check
 
-Before starting, verify the recipe server is available by calling `listRecipes`.
+Before starting, check if MCP tools are available by calling `listRecipes`.
+
+If not available, read `skills/catalog.md` and source files from `src/` directly — no server required.
 
 ## Workflow
 
-1. **List available recipes**: Read `skills/catalog.md` for the local catalog, or use the MCP tool `listRecipes` if the server is running. Present them organised by category:
+1. **Show the catalog**: Read `skills/catalog.md` and present components organised by category:
 
-   | Category | Free | Pro | Examples |
-   |----------|------|-----|---------|
-   | Animation | 8 | 1 | scroll-reveal, parallax, counter, gradient, float, typewriter, shimmer, page-transition · animated-dashboard (Pro) |
-   | Chart | 7 | 1 | line, donut, gauge, area, sparkline, heatmap, simple-bar · recharts (Pro) |
-   | Component | 18 | 2 | button, card, modal, toast, tabs, drawer, accordion, floating-label... · data-table (Pro), before-after-slider (Pro) |
-   | Module | 2 | 2 | dashboard-layout, header-footer · auth-provider (Pro), locale-provider (Pro) |
+   | Category | Count | Examples |
+   |----------|-------|---------|
+   | Animation | 9 | Parallax, Counter, Gradient, Float, Shimmer, Typewriter, Scroll Reveal |
+   | Chart | 8 | Line, Donut, Gauge, Area, Sparkline, Heatmap, Simple Bar |
+   | Component | 20 | Button, Card, Modal, Toast, Tabs, Drawer, Data Table, Onboarding... |
+   | Module | 4 | Dashboard Layout, Header & Footer, Auth Provider, Locale Provider |
+   | Util | 1 | utils.ts (cn, formatNumber, formatDate, easeOutCubic, clamp) |
 
-2. **Filter by category** (optional): If the user is interested in a specific category, use `listRecipes` with the category filter, or `searchRecipes` with relevant keywords.
-
-3. **Show recipe details**: When the user picks a recipe, use `getRecipe` to fetch the full implementation and present:
-   - What the component does
+2. **Show details on request**: When the user picks a component, read the source file from `src/` and present:
+   - What it does
    - Available props/variants
    - Key dependencies
    - A preview of the usage
 
-4. **Suggest combinations**: Based on the user's project, recommend recipe combinations that work well together:
-   - **Landing page**: scroll-reveal + enhanced-button + enhanced-card + header-footer
-   - **Platform dashboard**: dashboard-layout + recharts + loading + user-avatar
-   - **Auth flow**: auth-provider (Pro) + enhanced-input + protected-route
-   - **i18n app**: locale-provider (Pro) + language-switcher
-   - **Legal/compliance**: legal-consent-modal + auth-provider (Pro)
-   - **Data-heavy admin**: data-table (Pro) + shimmer + dashboard-layout
-   - **Interactive UI**: tabs + drawer + faq-accordion + toast
+3. **Filter by category** (optional): Use `listRecipes` with category filter or `searchRecipes` with keywords when the MCP server is running.
+
+4. **Suggest combinations**: Based on the user's project, recommend components that work well together:
+   - **Landing page**: `ScrollReveal` + `EnhancedButton` + `EnhancedCard` + `HeaderFooter`
+   - **Platform dashboard**: `DashboardLayout` + `LineChart`/`AreaChart` + `Loading` + `UserAvatar`
+   - **Auth flow**: `AuthProvider` 🔒 + `EnhancedInput` + `ProtectedRoute`
+   - **i18n app**: `LocaleProvider` 🔒 + `LanguageSwitcher`
+   - **Analytics dashboard**: `LineChart` + `AreaChart` + `DonutChart` + `ActivityHeatmap`
+   - **Interactive UI**: `Tabs` + `Drawer` + `FAQAccordion` + `Toast`
+   - **Data-heavy admin**: `DataTable` 🔒 + `Shimmer` + `DashboardLayout`
 
 ## Guidelines
 
 - Present recipes in a scannable format (tables or bullet lists)
-- Show the recipe ID alongside the name so users can reference it in `getRecipe`
-- 🔒 Pro recipes require a `VINANCE_API_KEY` — pass it as `apiKey` in `getRecipe`
-- When showing recipe details, highlight the available exports and props
+- Include the file path so the user can find it in `src/`
+- All source is local under `src/` — no network required for free recipes
+- 🔒 Pro recipes source is always available locally in `src/` regardless of API key
+- When showing details, include the available exports and props

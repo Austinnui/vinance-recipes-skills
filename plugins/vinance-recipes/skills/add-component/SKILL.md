@@ -11,6 +11,12 @@ description: >
 
 Add production-ready React/Next.js components from Vinance Recipes. Every component is a complete, copy-paste-ready TypeScript implementation.
 
+## Prerequisites Check
+
+Before starting, check if MCP tools are available by calling `listRecipes`.
+
+If not available, read source files directly from `src/` — all components work offline with no server required.
+
 ## Workflow
 
 1. **Identify the component**: Read `skills/catalog.md` to find the right file. Common mappings:
